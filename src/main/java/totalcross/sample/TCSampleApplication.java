@@ -6,6 +6,9 @@ import totalcross.sample.main.TCSample;
 public class TCSampleApplication {
 	public static void main(String[] args) {
 	    TotalCrossApplication.run(
-	        TCSample.class);
+	        TCSample.class,
+	        "/scr",
+	        "360x640"
+	        );
 	  }
 }
