@@ -8,6 +8,12 @@ public class TCSampleApplication {
 	    TotalCrossApplication.run(
 	        TCSample.class,
 	        "/scr",
+	        "360x568",
+//	        "720x1136",
+//	        "768x1024",
+//	        "/scale",
+//	        "0.5",
+	        "/scr",
 	        "360x640"
 	        );
 	  }
